@@ -2,6 +2,10 @@
 
 A WebGL particle simulation that morphs between four 3D shapes using 20,000 particles. Built as a single self-contained HTML file with no build step required.
 
+**[▶ Try it live](https://wonjyou.github.io/morphing-particle-swarm/)**
+
+[![20,000 particles forming a cube that shades from green to purple, with the shape and parameter controls on the right](screenshot.png)](https://wonjyou.github.io/morphing-particle-swarm/)
+
 ![Particle Engine](https://img.shields.io/badge/WebGL-Three.js_r160-green) ![No Dependencies](https://img.shields.io/badge/build-none-blue) ![Single File](https://img.shields.io/badge/dist-single_file-orange)
 
 ## Demo
